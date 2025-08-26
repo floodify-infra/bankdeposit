@@ -1,0 +1,37 @@
+We are developing software that takes an image and creates similar images, while keeping ONLY the core essential pieces of the original.
+
+*This is what we currently have:*
+1. read the image and prompt that is written and referenced in inspo.json
+2. create a prompt template, which ensures everything in the image is stable and stays the same except one fundamental change (example: image subject)
+-> Use Gemini
+-> Mark references with placeholders like [REFERENCE] (ex: [SETTING])
+-> Only reference one or two placeholders max and keep everything else the same or similar to the original prompt is inspo.json 
+3. generate a prompt with the prompt template in (2) replacing just the referenced placeholders
+-> use OpenAI
+-> the input of this should not include the replacing subject/setting/style/etc.
+-> the input of the [REFERENCE] placeholder should be just a generalized openai prompt that can replace the placeholders for hundreds of different new prompts in the future
+4. generate an image using the prompt in (3)
+-> use Midjourney
+
+*This is what we have to develop:*
+5. Create a new edit_profile in account_edit_profiles table of db with the name of the inspiration (inspiration png/jpg/jpeg/webp file - no extension) if it doesn't exist 
+-> to connect to db use MYSQL_HOST, MYSQL_DATABASE, MYSQL_USER, MYSQL_PASSWORD env variables and the ssl_certificate
+-> use sqlalchemy but just do the create_engine() with the string and certificate
+-> main_comp_id = 3081
+-> is_lyric_video = 1
+-> key = also name of (inspiration png/jpg/jpeg/webp file - no extension)
+-> set rest with default, if not null then just do anything that works 
+6. Create a new tag with the name (inspiration png/jpg/jpeg/webp file - no extension)
+7. Create account_edit_profile_comp_layers copy and pasting layers from edit_profile_id = 6 and make all the tag_id's = the id of the tag made in (6)
+
+In a for loop: 
+A. (3 - generate prompt) 
+B. (4 - generate image)
+C. 8. Store into odcontainer (you can use AZURE_STORAGE_CONNECTION_STRING and AZURE_BLOB_CONTAINER)
+-> directory should be static/reactive_overlays/{(inspiration png/jpg/jpeg/webp file - no extension)}
+D. 9. Create a row in overlays with the name of the generated file (no extension)
+E. 10. Create a row in overlay_tags with the id from (6) as tag_id and (9) as overlay_id
+
+Note: if we didn't JUST create the account_edit_profile, tag, you can search for it using the name of the inspiration without extnension
+
+**IMPORTANT**: Before creating new records in steps 5-6, first check if they already exist using the inspiration filename (without extension) as the search key. If found, use the existing records instead of creating duplicates.
