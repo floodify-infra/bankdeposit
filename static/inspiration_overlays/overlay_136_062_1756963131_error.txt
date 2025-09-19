@@ -1,0 +1,4 @@
+Change Prompt: Change the setting to a vibrant, sun-drenched beach, the texture to rough, windswept sand and weathered wood, the palette to warm, saturated oranges, yellows, and blues, and the perspective to a low, wide-angle shot from the sand looking up.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:51

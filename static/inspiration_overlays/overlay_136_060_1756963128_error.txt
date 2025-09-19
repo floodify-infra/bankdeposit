@@ -1,0 +1,4 @@
+Change Prompt: Change the lighting to dramatic chiaroscuro, the motion to a dynamic, slightly blurred action shot of her tossing the pen, the perspective to a low-angle wide shot, and the textures to rough, grainy surfaces and metallic accents.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:48

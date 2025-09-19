@@ -1,0 +1,7 @@
+Original Prompt:
+the mad max rusted jeep waggoneer with vloggers inside filming him on iphones drives away down a dark desert road lined with cactus and abandonned cars
+
+Constant: any car
+
+Template:
+the mad max rusted [VEHICLE_TYPE] with [OCCUPANTS] inside filming him on iphones drives away down a dark desert road lined with [BACKGROUND_ELEMENTS] and abandonned cars

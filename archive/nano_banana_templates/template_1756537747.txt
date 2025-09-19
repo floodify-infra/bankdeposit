@@ -1,0 +1,5 @@
+Original Prompt:
+vhs footage of black kitty wearingwith pink blanket, holding starbuck coffee riding subway, The photo is taken from above and has a Polaroid effect. pink pastel aesthetic. Tumblr aesthetic
+
+Template:
+VHS footage of [SUBJECT] with [OBJECT], holding [ITEM] riding subway. The photo is taken from above and has a Polaroid effect. [COLOR] pastel aesthetic. Tumblr aesthetic.

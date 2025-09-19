@@ -1,0 +1,4 @@
+Change Prompt: Change the perspective to a dynamic, low-angle shot, the lighting to a dramatic chiaroscuro style with a single spotlight, the motion to a playful, slightly energetic pose, the palette to a vibrant, jewel-toned scheme, and the mood to confident and mischievous.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:12

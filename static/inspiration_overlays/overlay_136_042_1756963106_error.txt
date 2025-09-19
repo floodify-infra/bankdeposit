@@ -1,0 +1,4 @@
+Change Prompt: Change the motion to a dynamic, energetic jump shot, the lighting to a dramatic chiaroscuro style with strong backlighting, and the texture to rough, gritty concrete and metallic jewelry.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:26

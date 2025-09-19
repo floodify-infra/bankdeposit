@@ -1,0 +1,10 @@
+Change Prompt: Change the mood to intense suspense, the setting to a dimly lit, rain-swept alley at night, the motion to a dynamic, blurred action scene, and the lighting to dramatic chiaroscuro with a single, powerful spotlight.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_117.jpg
+Timestamp: 2025-09-03 21:40:47
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

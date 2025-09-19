@@ -1,0 +1,4 @@
+Change Prompt: Change the palette to deep blues, greens, and golds; shift the perspective to a dramatic low-angle shot; relocate the setting to a bustling, nighttime cityscape.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:57

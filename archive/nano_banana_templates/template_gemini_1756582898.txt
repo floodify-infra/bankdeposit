@@ -1,0 +1,7 @@
+Original Prompt:
+A portable cassette tape player with functional heart-shaped and star-shaped buttons, made of translucent bubblegum pink plastic. Decorated with holographic and glittery Y2K-style stickers. A bubblegum pink retro-style headset with soft round ear cushions is casually placed next to the player. Toy-like design, kawaii aesthetic, chrome accents, glossy surface, soft studio lighting, on a clean white background, highly realistic
+
+Constant: vibe
+
+Template:
+A [SUBJECT] with functional [SHAPE] and [ANOTHER_SHAPE]-shaped buttons, made of translucent bubblegum pink plastic. Decorated with holographic and glittery Y2K-style stickers. A bubblegum pink retro-style headset with soft round ear cushions is casually placed next to the [SUBJECT]. Toy-like design, kawaii aesthetic, chrome accents, glossy surface, soft studio lighting, on a clean white background, highly realistic.

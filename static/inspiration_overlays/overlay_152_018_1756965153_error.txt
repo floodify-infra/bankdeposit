@@ -1,0 +1,4 @@
+Change Prompt: Change the palette to warm oranges and deep browns, the setting to a sun-drenched desert landscape at sunset, the lighting to dramatic, golden hour light, and the textures to rough-hewn rock and flowing silk.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_152.jpg
+Timestamp: 2025-09-03 22:52:33

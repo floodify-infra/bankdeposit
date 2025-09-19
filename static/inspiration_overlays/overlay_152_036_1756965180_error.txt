@@ -1,0 +1,4 @@
+Change Prompt: Change the lighting to dramatic chiaroscuro, the motion to a dynamic, energetic pose, and the texture and palette to a rough, textured, warm autumnal scene with deep reds, oranges, and browns.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_152.jpg
+Timestamp: 2025-09-03 22:53:00

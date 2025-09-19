@@ -1,0 +1,4 @@
+Change Prompt: Change the image to a dynamic, swirling vortex of vibrant autumn leaves, illuminated by the warm glow of a setting sun over a lush forest,  creating a sense of energetic movement and rich color.
+Error: 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}
+Reference Image: static/inspiration_overlays/temp_inspiration_124.jpg
+Timestamp: 2025-09-03 21:51:41

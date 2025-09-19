@@ -1,0 +1,7 @@
+Original Prompt:
+vhs footage of black kitty wearingwith pink blanket, holding starbuck coffee riding subway, The photo is taken from above and has a Polaroid effect. pink pastel aesthetic. Tumblr aesthetic
+
+Constant: vibe
+
+Template:
+vhs footage of [SUBJECT] wearing [ACCESSORY] with [BLANKET_COLOR] blanket, holding [DRINK_ITEM] riding subway, The photo is taken from above and has a Polaroid effect. pink pastel aesthetic. playful, quirky, nostalgic

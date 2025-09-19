@@ -1,0 +1,4 @@
+Change Prompt: Change the texture to rough, gritty concrete; the lighting to harsh, dramatic chiaroscuro; the mood to intense, brooding contemplation; and the palette to deep blues, grays, and muted oranges.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:17:25

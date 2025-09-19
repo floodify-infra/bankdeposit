@@ -1,0 +1,5 @@
+Original Prompt:
+A cute hamster wearing fashionable sunglasses lies leisurely on a lifebuoy near the shore. A gentle wave approaches, lifting the lifebuoy slightly as the sunlight sparkles on the water surface. The hamster reclines comfortably, looking relaxed, as if waiting for the wave. Realistic style, warm and high-quality picture, cinematic detail.
+
+Template:
+A cute [SUBJECT] wearing fashionable [ACCESSORY] lies leisurely on a [OBJECT] near the shore. A gentle wave approaches, lifting the [OBJECT] slightly as the sunlight sparkles on the water surface. The [SUBJECT] reclines comfortably, looking relaxed, as if waiting for the wave. Realistic style, warm and high-quality picture, cinematic detail.

@@ -1,0 +1,10 @@
+Change Prompt: Change the mood to serene contemplation, the texture to a painterly, almost watercolor effect, and the motion to a gentle, slow-motion drift of hair and clothing.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_101.jpg
+Timestamp: 2025-09-03 19:27:31
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

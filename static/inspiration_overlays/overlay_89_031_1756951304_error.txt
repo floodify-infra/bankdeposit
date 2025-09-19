@@ -1,0 +1,4 @@
+Change Prompt: Change the image to a vibrant, sun-drenched beach scene; the girl, now in a flowing summer dress,  is dynamically running towards the ocean,  shot from a high-angle long shot, radiating joyful energy.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_89.jpg
+Timestamp: 2025-09-03 19:01:44

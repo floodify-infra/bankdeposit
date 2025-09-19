@@ -1,0 +1,4 @@
+Change Prompt: Change the lighting to dramatic chiaroscuro, the mood to intense focus and determination, and the setting to a dimly lit art studio at night.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:17:22

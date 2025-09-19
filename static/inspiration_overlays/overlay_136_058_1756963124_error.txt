@@ -1,0 +1,4 @@
+Change Prompt: Change the setting to a vibrant, neon-lit arcade, the texture to gritty, high-contrast surfaces, the motion to dynamic, energetic movement, the lighting to dramatic chiaroscuro, and the palette to bold, saturated cyberpunk hues.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:44

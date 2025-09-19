@@ -1,0 +1,4 @@
+Change Prompt: Change the mood to playful mischievousness, the texture to rough, worn fabrics and brightly colored, slightly unkempt hair, and the palette to vibrant, warm tones with contrasting neon accents.
+Error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+Reference Image: static/inspiration_overlays/temp_inspiration_102.jpg
+Timestamp: 2025-09-03 19:28:05

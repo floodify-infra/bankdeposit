@@ -1,0 +1,5 @@
+Use the post profile group global001
+Use the account edit profile global001
+Use the tag global001
+
+We're going to create a system that takes base images (inspirations) and makes static assets (overlays). We have to do 2 things. 1 find inspirations and 2 create overlays. 

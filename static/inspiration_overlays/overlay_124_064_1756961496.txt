@@ -1,0 +1,10 @@
+Change Prompt: Change the perspective to a dramatic low-angle shot, the texture to rough, swirling, painted strokes, the motion to a gentle, flowing animation of the bars warping and shifting, and the setting to a vibrant, starry night sky.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_124.jpg
+Timestamp: 2025-09-03 21:51:36
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

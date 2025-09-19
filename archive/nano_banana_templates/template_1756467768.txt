@@ -1,0 +1,5 @@
+Original Prompt:
+distorted VHS playback of an angel forgetting its wings, halo reduced to a trembling lens flare smudged by the tape
+
+Template:
+distorted [TECHNOLOGY] playback of a [SUBJECT] forgetting its [FEATURE], [ATTRIBUTE] reduced to a trembling [VISUAL EFFECT] smudged by the [OBJECT]

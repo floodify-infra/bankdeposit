@@ -213,6 +213,9 @@ CREATE TABLE `accounts` (
   `manual_lock` INT NULL DEFAULT 0 ,
   `is_flagged` TINYINT NULL DEFAULT 0 ,
   `flag_reason` VARCHAR(255) NULL,
+  `ip_address` VARCHAR(45) NULL,
+  `country_code` VARCHAR(2) NULL,
+  `overlay_id` INT NULL,
    PRIMARY KEY (`id`)
 )
 ENGINE = InnoDB;
@@ -270,6 +273,13 @@ CREATE TABLE `campaign_budgets` (
   `campaign_id` INT NULL,
   `spend_date` DATE NULL,
   `budget` INT NULL,
+   PRIMARY KEY (`id`)
+)
+ENGINE = InnoDB;
+CREATE TABLE `campaign_captions` ( 
+  `id` INT AUTO_INCREMENT NOT NULL,
+  `campaign_id` INT NOT NULL,
+  `text` VARCHAR(1000) NOT NULL,
    PRIMARY KEY (`id`)
 )
 ENGINE = InnoDB;
@@ -374,6 +384,32 @@ CREATE TABLE `distribution_logs` (
    PRIMARY KEY (`id`)
 )
 ENGINE = InnoDB;
+CREATE TABLE `earning_rules` ( 
+  `id` INT AUTO_INCREMENT NOT NULL,
+  `rule_name` VARCHAR(250) NOT NULL,
+  `is_active` TINYINT NOT NULL DEFAULT 1 ,
+  `effective_from` TIMESTAMP NOT NULL,
+  `effective_until` TIMESTAMP NULL COMMENT 'NULL means "until further notice"' ,
+  `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ,
+  `updated_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ,
+   PRIMARY KEY (`id`)
+)
+ENGINE = InnoDB
+COMMENT = 'Stores version-controlled earnings rules with effective dates';
+CREATE TABLE `earning_rules_details` ( 
+  `id` INT AUTO_INCREMENT NOT NULL,
+  `rule_id` INT NOT NULL,
+  `platform` ENUM('TT','IG','YT','ALL') NOT NULL,
+  `post_type` ENUM('MANUAL','AUTOMATIC','BOTH') NOT NULL,
+  `is_first_post` TINYINT NOT NULL DEFAULT 0  COMMENT 'True for first post bonuses' ,
+  `min_views` INT NOT NULL,
+  `max_views` INT NULL COMMENT 'NULL means there is no next threshold' ,
+  `value_in_cents` INT NOT NULL COMMENT 'Base amount in cents (50 = $0.50)' ,
+  `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ,
+   PRIMARY KEY (`id`)
+)
+ENGINE = InnoDB
+COMMENT = 'Stores specific earning thresholds and rates for each earning rule';
 CREATE TABLE `edit_layers` ( 
   `id` INT AUTO_INCREMENT NOT NULL,
   `edit_id` INT NULL,
@@ -528,33 +564,31 @@ CREATE TABLE `influencers` (
    PRIMARY KEY (`id`)
 )
 ENGINE = InnoDB;
-CREATE TABLE `inspo` ( 
+CREATE TABLE `inspiration_overlay_rules` ( 
   `id` INT AUTO_INCREMENT NOT NULL,
-  `video_id` VARCHAR(255) NULL,
-  `platform` VARCHAR(2) NULL,
-  `username` VARCHAR(255) NULL,
-  `description` VARCHAR(2500) NULL,
-  `views` INT NULL,
-  `likes` INT NULL,
-  `comments` INT NULL,
-  `shares` INT NULL,
-  `saves` INT NULL,
-  `created_at` DATETIME NULL,
-  `blob_url` VARCHAR(2000) NULL,
-  `audio_blob_url` VARCHAR(255) NULL,
+  `ct_starting_assets` INT NULL,
+  `ct_edits_factor` FLOAT NULL,
+  `same_tag_factor` FLOAT NULL,
+  `diff_tag_factor` FLOAT NULL,
    PRIMARY KEY (`id`)
 )
 ENGINE = InnoDB;
-CREATE TABLE `inspo_scenes` ( 
+CREATE TABLE `inspirations` ( 
   `id` INT AUTO_INCREMENT NOT NULL,
-  `inspo_id` INT NULL,
-  `sequence_no` INT NULL,
-  `start_time` FLOAT NULL,
-  `end_time` FLOAT NULL,
-  `prompt` VARCHAR(2000) NULL,
-  `blob_url` VARCHAR(511) NULL,
+  `name` VARCHAR(255) NULL,
+  `subject_atom` VARCHAR(1000) NULL,
+  `setting_atom` VARCHAR(1000) NULL,
+  `palette_atom` VARCHAR(1000) NULL,
+  `motion_atom` VARCHAR(1000) NULL,
+  `perspective_atom` VARCHAR(1000) NULL,
+  `texture_atom` VARCHAR(1000) NULL,
+  `lighting_atom` VARCHAR(1000) NULL,
+  `mood_atom` VARCHAR(1000) NULL,
+  `model` VARCHAR(64) NULL,
+  `blob_link` VARCHAR(1000) NULL,
+  `constant` VARCHAR(64) NULL,
    PRIMARY KEY (`id`),
-  CONSTRAINT `UQ_inspo_scenes_inspo_id_sequence_no` UNIQUE (`inspo_id`, `sequence_no`)
+  CONSTRAINT `UQ_inspirations_name` UNIQUE (`name`)
 )
 ENGINE = InnoDB;
 CREATE TABLE `listing_images` ( 
@@ -664,18 +698,6 @@ CREATE TABLE `manual_orders` (
   `status` VARCHAR(25) NULL DEFAULT 'WAITING' ,
   `edit_id` INT NULL,
    PRIMARY KEY (`id`)
-)
-ENGINE = InnoDB;
-CREATE TABLE `new_table` ( 
-  `id` INT AUTO_INCREMENT NOT NULL,
-  `inspo_id` INT NULL,
-  `sequence_no` INT NULL,
-  `start_time` FLOAT NULL,
-  `end_time` FLOAT NULL,
-  `prompt` VARCHAR(1000) NULL,
-  `blob_url` VARCHAR(1000) NULL,
-   PRIMARY KEY (`id`),
-  CONSTRAINT `UQ_new_table_inspo_id_sequence_no` UNIQUE (`inspo_id`, `sequence_no`)
 )
 ENGINE = InnoDB;
 CREATE TABLE `niche_templates` ( 
@@ -812,7 +834,12 @@ CREATE TABLE `overlays` (
   `uploaded` DATETIME NULL DEFAULT CURRENT_TIMESTAMP ,
   `ext` VARCHAR(4) NULL,
   `avatar_id` INT NULL,
-  `prompt` VARCHAR(2000) NULL,
+  `prompt` VARCHAR(5000) NULL,
+  `similarity_buffer` FLOAT NULL DEFAULT 0.7 ,
+  `inspiration_id` INT NULL,
+  `blob_link` VARCHAR(1000) NULL,
+  `image_description` VARCHAR(5000) NULL,
+  `model` VARCHAR(64) NULL,
    PRIMARY KEY (`id`),
   CONSTRAINT `UQ_reactive_overlays_name` UNIQUE (`name`)
 )
@@ -865,12 +892,6 @@ ENGINE = InnoDB;
 CREATE TABLE `post_profile_groups` ( 
   `id` INT AUTO_INCREMENT NOT NULL,
   `name` VARCHAR(50) NULL,
-  `aep_passed_10_mult` FLOAT NOT NULL DEFAULT 1 ,
-  `aep_watch_pct_mult` FLOAT NOT NULL DEFAULT 1 ,
-  `aep_median_views_mult` FLOAT NOT NULL DEFAULT 1 ,
-  `aep_full_video_watched_rate_mult` FLOAT NOT NULL DEFAULT 1 ,
-  `video_recency_mult` FLOAT NOT NULL DEFAULT 1 ,
-  `recency_lookback` INT NOT NULL DEFAULT 7 ,
   `processor_id` INT NULL DEFAULT 12 ,
   `is_manual` INT NULL DEFAULT 0 ,
   `is_processing` INT NULL DEFAULT 0 ,
@@ -960,6 +981,11 @@ CREATE TABLE `posts` (
   `updated_at` DATETIME NULL,
   `manual_post_link` VARCHAR(250) NULL,
   `video_id` VARCHAR(250) NULL,
+  `posted_date` DATE NULL,
+  `is_user_first_qualified_post` TINYINT NULL,
+  `value_in_cents` INT NOT NULL DEFAULT -1 ,
+  `is_qualified` TINYINT NULL DEFAULT 0 ,
+  `earning_rule_id` INT NULL,
    PRIMARY KEY (`id`),
   CONSTRAINT `UQ_posts_id` UNIQUE (`id`),
   CONSTRAINT `UQ_posts_account_schedule_id_account_rental_id` UNIQUE (`account_schedule_id`, `account_rental_id`)
@@ -1042,7 +1068,9 @@ CREATE TABLE `tags` (
   `is_video_only` INT NULL DEFAULT 0 ,
   `is_audio_and_video` INT NULL DEFAULT 0 ,
   `is_deleted` INT NULL DEFAULT 0 ,
-   PRIMARY KEY (`id`)
+  `inspiration_id` INT NULL,
+   PRIMARY KEY (`id`),
+  CONSTRAINT `UQ_tags_inspiration_id` UNIQUE (`inspiration_id`)
 )
 ENGINE = InnoDB;
 CREATE TABLE `task_tracking` ( 
@@ -1349,6 +1377,10 @@ CREATE TABLE `users` (
   `manual_posts` INT NULL DEFAULT 0 ,
   `firebase_uid` VARCHAR(255) NULL,
   `is_restricted` TINYINT NOT NULL DEFAULT 0 ,
+  `first_post_backfilled` TINYINT NOT NULL DEFAULT 0 ,
+  `first_qualified_post_id` VARCHAR(250) NULL,
+  `signup_ip_address` VARCHAR(100) NULL,
+  `signup_country` VARCHAR(100) NULL,
    PRIMARY KEY (`id`),
   CONSTRAINT `email` UNIQUE (`email`),
   CONSTRAINT `UQ_users_email` UNIQUE (`email`),
@@ -1514,7 +1546,9 @@ ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_artist_id` FOREIGN KEY (`arti
 ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_avatar_id` FOREIGN KEY (`avatar_id`) REFERENCES `avatars` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_influencer_id` FOREIGN KEY (`influencer_id`) REFERENCES `influencers` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_niche_id` FOREIGN KEY (`niche_id`) REFERENCES `niches` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_overlay_id` FOREIGN KEY (`overlay_id`) REFERENCES `overlays` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `accounts` ADD CONSTRAINT `FK_accounts_post_profile_group_id` FOREIGN KEY (`post_profile_group_id`) REFERENCES `post_profile_groups` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE `campaign_captions` ADD CONSTRAINT `FK_campaign_captions_campaign_id` FOREIGN KEY (`campaign_id`) REFERENCES `campaigns` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `campaign_ideas` ADD CONSTRAINT `FK_campaign_ideas_campaign_id` FOREIGN KEY (`campaign_id`) REFERENCES `campaigns` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `campaign_references` ADD CONSTRAINT `refs` FOREIGN KEY (`campaign_id`) REFERENCES `campaigns` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `campaigns` ADD CONSTRAINT `FK_campaigns_artist_id` FOREIGN KEY (`artist_id`) REFERENCES `artists` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
@@ -1530,6 +1564,7 @@ ALTER TABLE `distribution_logs` ADD CONSTRAINT `FK_distribution_logs_account_sch
 ALTER TABLE `distribution_logs` ADD CONSTRAINT `FK_distribution_logs_post_profile_group_id` FOREIGN KEY (`post_profile_group_id`) REFERENCES `post_profile_groups` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `distribution_logs` ADD CONSTRAINT `FK_distribution_logs_processor_id` FOREIGN KEY (`processor_id`) REFERENCES `processors` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `distribution_logs` ADD CONSTRAINT `FK_distribution_logs_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE `earning_rules_details` ADD CONSTRAINT `fk_rule_id` FOREIGN KEY (`rule_id`) REFERENCES `earning_rules` (`id`) ON DELETE RESTRICT ON UPDATE NO ACTION;
 ALTER TABLE `edit_profile_template_comp_layers` ADD CONSTRAINT `FK_edit_profile_template_comp_layers_edit_profile_id` FOREIGN KEY (`edit_profile_id`) REFERENCES `edit_profile_templates` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `edit_profile_template_comp_layers` ADD CONSTRAINT `FK_edit_profile_template_comp_layers_layer_id` FOREIGN KEY (`layer_id`) REFERENCES `main_comp_layers` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `edit_profile_template_comp_layers` ADD CONSTRAINT `FK_edit_profile_template_comp_layers_tag_id` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
@@ -1546,7 +1581,6 @@ ALTER TABLE `gen_tags` ADD CONSTRAINT `FK_gen_tags_ref_id` FOREIGN KEY (`object_
 ALTER TABLE `gen_tags` ADD CONSTRAINT `FK_gen_tags_style_id` FOREIGN KEY (`style_id`) REFERENCES `gen_styles` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `gen_tags` ADD CONSTRAINT `FK_gen_tags_tag_id` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `hooks` ADD CONSTRAINT `FK_hooks_campaign_id` FOREIGN KEY (`campaign_id`) REFERENCES `campaigns` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
-ALTER TABLE `inspo_scenes` ADD CONSTRAINT `FK_inspo_scenes_inspo_id` FOREIGN KEY (`inspo_id`) REFERENCES `inspo` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `listing_images` ADD CONSTRAINT `FK_listing_images_listing_id` FOREIGN KEY (`listing_id`) REFERENCES `listings` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `listing_images_history` ADD CONSTRAINT `listing_images_history_ibfk_1` FOREIGN KEY (`listing_id`) REFERENCES `listings` (`id`) ON DELETE NO ACTION ON UPDATE NO ACTION;
 ALTER TABLE `listing_images_history` ADD CONSTRAINT `listing_images_history_ibfk_2` FOREIGN KEY (`changed_by`) REFERENCES `users` (`id`) ON DELETE NO ACTION ON UPDATE NO ACTION;
@@ -1560,7 +1594,6 @@ ALTER TABLE `manual_orders` ADD CONSTRAINT `FK_manual_orders_account_id` FOREIGN
 ALTER TABLE `manual_orders` ADD CONSTRAINT `FK_manual_orders_campaign_id` FOREIGN KEY (`campaign_id`) REFERENCES `campaigns` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `manual_orders` ADD CONSTRAINT `FK_manual_orders_edit_id` FOREIGN KEY (`edit_id`) REFERENCES `edits` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `manual_orders` ADD CONSTRAINT `FK_manual_orders_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
-ALTER TABLE `new_table` ADD CONSTRAINT `FK_new_table_inspo_id` FOREIGN KEY (`inspo_id`) REFERENCES `inspo` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `niche_templates` ADD CONSTRAINT `FK_niche_templates_niche_id` FOREIGN KEY (`niche_id`) REFERENCES `niches` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `niche_templates` ADD CONSTRAINT `FK_niche_templates_template_id` FOREIGN KEY (`template_id`) REFERENCES `edit_profile_templates` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `niches` ADD CONSTRAINT `FK_niches_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
@@ -1576,6 +1609,7 @@ ALTER TABLE `overlay_tags` ADD CONSTRAINT `FK_overlay_tags_overlay_id` FOREIGN K
 ALTER TABLE `overlay_tags` ADD CONSTRAINT `FK_overlay_tags_tag_id` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `overlay_text` ADD CONSTRAINT `FK_overlay_text_overlay_id` FOREIGN KEY (`overlay_id`) REFERENCES `overlays` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `overlays` ADD CONSTRAINT `FK_overlays_avatar_id` FOREIGN KEY (`avatar_id`) REFERENCES `avatars` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+ALTER TABLE `overlays` ADD CONSTRAINT `FK_overlays_inspiration_id` FOREIGN KEY (`inspiration_id`) REFERENCES `inspirations` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `overlays` ADD CONSTRAINT `FK_overlays_similar_artist_id` FOREIGN KEY (`similar_artist_id`) REFERENCES `artist_similar` (`id`) ON DELETE NO ACTION ON UPDATE NO ACTION;
 ALTER TABLE `post_profile_group_captions` ADD CONSTRAINT `FK_post_profile_group_captions_post_profile_group_id` FOREIGN KEY (`post_profile_group_id`) REFERENCES `post_profile_groups` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `post_profile_group_edit_profiles` ADD CONSTRAINT `FK_post_profile_group_edit_profiles_aep_id` FOREIGN KEY (`aep_id`) REFERENCES `account_edit_profiles` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
@@ -1586,11 +1620,13 @@ ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_account_id` FOREIGN KEY (`account_i
 ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_account_rental_id` FOREIGN KEY (`account_rental_id`) REFERENCES `account_rentals` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_account_schedule_id` FOREIGN KEY (`account_schedule_id`) REFERENCES `account_schedules` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_account_schedule_new_id` FOREIGN KEY (`account_schedule_new_id`) REFERENCES `account_schedules_new` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;
+ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_earning_rule_id` FOREIGN KEY (`earning_rule_id`) REFERENCES `earning_rules_details` (`id`) ON DELETE NO ACTION ON UPDATE CASCADE;
 ALTER TABLE `posts` ADD CONSTRAINT `FK_posts_edit_id` FOREIGN KEY (`edit_id`) REFERENCES `edits` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `shots` ADD CONSTRAINT `FK_shots_influencer_id` FOREIGN KEY (`influencer_id`) REFERENCES `influencers` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `shots` ADD CONSTRAINT `FK_shots_story_id` FOREIGN KEY (`story_id`) REFERENCES `stories` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `songs` ADD CONSTRAINT `FK_songs_artist_id` FOREIGN KEY (`artist_id`) REFERENCES `artists` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `stories` ADD CONSTRAINT `FK_stories_influencer_id` FOREIGN KEY (`influencer_id`) REFERENCES `influencers` (`id`) ON DELETE CASCADE ON UPDATE NO ACTION;
+ALTER TABLE `tags` ADD CONSTRAINT `FK_tags_inspiration_id` FOREIGN KEY (`inspiration_id`) REFERENCES `inspirations` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `tiktoks` ADD CONSTRAINT `FK_tiktoks_account_id` FOREIGN KEY (`account_id`) REFERENCES `accounts` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE;
 ALTER TABLE `transaction_details` ADD CONSTRAINT `FK_transaction_details_account_rental_id` FOREIGN KEY (`account_rental_id`) REFERENCES `account_rentals` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `transaction_details` ADD CONSTRAINT `FK_transaction_details_account_schedule_id` FOREIGN KEY (`account_schedule_id`) REFERENCES `account_schedules` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
@@ -1614,6 +1650,7 @@ ALTER TABLE `user_purchases` ADD CONSTRAINT `FK_user_purchases_user_id` FOREIGN 
 ALTER TABLE `user_tags` ADD CONSTRAINT `FK_user_tags_tag_id` FOREIGN KEY (`tag_id`) REFERENCES `tags` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `user_tags` ADD CONSTRAINT `FK_user_tags_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `user_timeslots` ADD CONSTRAINT `FK_user_publish_times_user_id` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
+ALTER TABLE `users` ADD CONSTRAINT `FK_users_first_qualified_post_id` FOREIGN KEY (`first_qualified_post_id`) REFERENCES `posts` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;
 ALTER TABLE `users` ADD CONSTRAINT `FK_users_referred_by` FOREIGN KEY (`referred_by`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;
 ALTER TABLE `vfx_group_vfxs` ADD CONSTRAINT `FK_vfx_group_vfxs_vfx_group_id` FOREIGN KEY (`vfx_group_id`) REFERENCES `vfx_groups` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 ALTER TABLE `vfx_group_vfxs` ADD CONSTRAINT `FK_vfx_group_vfxs_vfx_id` FOREIGN KEY (`vfx_id`) REFERENCES `vfxs` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;

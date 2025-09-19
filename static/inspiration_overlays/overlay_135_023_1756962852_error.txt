@@ -1,0 +1,4 @@
+Change Prompt: Change the perspective to a low, close-up shot from the foot of the bed; shift the palette to vibrant teal, sunny yellow, and crisp white; and replace soft textures with rough-hewn wood and crisp linen.
+Error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Request contains an invalid argument.', 'status': 'INVALID_ARGUMENT'}}
+Reference Image: static/inspiration_overlays/temp_inspiration_135.jpg
+Timestamp: 2025-09-03 22:14:12

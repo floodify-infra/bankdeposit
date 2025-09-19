@@ -1,0 +1,22 @@
+{
+  "SUBJECT": {
+    "description": "The main character or entity of the image sequence. This is an iconic animated character that is the focus of the image.",
+    "category": "subject",
+    "examples": [
+      "Mickey Mouse",
+      "Bugs Bunny",
+      "SpongeBob SquarePants"
+    ],
+    "guidance": "Choose a well-known animated character that is easily recognizable and can express joy and happiness. The character should be able to wear objects and interact with its environment, like poking its head out of a moving car window."
+  },
+  "OBJECT": {
+    "description": "An accessory or item that the main character is wearing. This object should be visible and identifiable in the image.",
+    "category": "object",
+    "examples": [
+      "red bow tie",
+      "blue baseball cap",
+      "green sunglasses"
+    ],
+    "guidance": "Choose an object that can be worn by the chosen animated character and is visually striking. The object should not obscure the character's face or expressions."
+  }
+}

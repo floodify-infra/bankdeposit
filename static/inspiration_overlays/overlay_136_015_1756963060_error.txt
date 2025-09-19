@@ -1,0 +1,4 @@
+Change Prompt: Change the lighting to dramatic chiaroscuro, the textures to rough, gritty surfaces and worn fabrics, the motion to a dynamic, slightly blurry action shot, and the palette to deep, saturated jewel tones.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:17:40

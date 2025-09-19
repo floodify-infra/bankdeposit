@@ -1,0 +1,26 @@
+{
+  "SUBJECT": {
+    "description": "The main character or entity in the image sequence or collage, which is an animated version of a real or fictional creature or object. The SUBJECT is the primary focus of the image and is repeated multiple times in the description.",
+    "category": "subject",
+    "examples": [
+      "kangaroo",
+      "koala",
+      "penguin",
+      "panda",
+      "elephant"
+    ],
+    "guidance": "Choose a recognizable and iconic creature or object that can be animated and can express joy and happiness. The chosen subject should be able to wear headphones and poke its head out of a car window."
+  },
+  "OBJECT": {
+    "description": "A specific accessory or item that the SUBJECT is wearing or using in the image. In the original inspiration, this is a pair of white headphones.",
+    "category": "object",
+    "examples": [
+      "sunglasses",
+      "hat",
+      "scarf",
+      "bandana",
+      "necklace"
+    ],
+    "guidance": "Choose an accessory or item that can be worn or used by the chosen SUBJECT. The object should be white or a light color to contrast with the dark, grainy background."
+  }
+}

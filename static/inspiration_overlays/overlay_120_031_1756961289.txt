@@ -1,0 +1,10 @@
+Change Prompt: Change the image to depict "Me core" carved deeply into rough, sun-bleached driftwood, viewed from a low, dynamic angle at sunset, with dramatic backlighting highlighting the text's texture and depth.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_120.jpg
+Timestamp: 2025-09-03 21:48:09
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

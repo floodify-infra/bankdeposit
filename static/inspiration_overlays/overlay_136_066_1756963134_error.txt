@@ -1,0 +1,4 @@
+Change Prompt: Change the motion to dynamic, energetic movement; the mood to vibrant excitement; and the setting to a bustling, colorful summer music festival.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:54

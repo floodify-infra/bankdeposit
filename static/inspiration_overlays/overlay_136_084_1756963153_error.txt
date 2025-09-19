@@ -1,0 +1,4 @@
+Change Prompt: Change the perspective to a low angle, wide shot; the texture to rough, gritty concrete and worn metal; the setting to a deserted, graffiti-covered alleyway at night; and the lighting to harsh, dramatic streetlights casting long shadows.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:13

@@ -1,0 +1,10 @@
+Change Prompt: Change the motion to a dynamic, energetic jump; shift the perspective to a low, wide angle shot; replace smooth textures with rough, gritty surfaces; and illuminate the scene with dramatic, high-contrast lighting.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_108.jpg
+Timestamp: 2025-09-03 19:42:55
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

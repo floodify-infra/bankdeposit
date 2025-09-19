@@ -1,0 +1,10 @@
+Change Prompt: Change the image to a vibrant sunset scene with "Me core" painted in bold, dripping fuchsia text on a weathered wooden signpost, viewed from a low angle, bathed in warm, golden light.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_120.jpg
+Timestamp: 2025-09-03 21:49:22
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

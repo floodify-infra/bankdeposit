@@ -1,0 +1,10 @@
+Change Prompt: Change the motion to a serene, slow-motion pose, the texture to a gritty, painterly style, the lighting to a dramatic chiaroscuro with a single spotlight, the perspective to a high-angle, bird's-eye view, and the mood to pensive contemplation.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_83.jpg
+Timestamp: 2025-09-03 18:54:15
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

@@ -1,0 +1,7 @@
+Original Prompt:
+First-person view from the edge of a tall rooftop in a modern city. The viewer’s legs and red sneakers hang over the ledge, with the wind subtly lifting the loose laces. Far below, cars move along busy intersections, and tiny pedestrians walk between cafes, buses, and traffic lights. Skyscrapers with glass facades rise on either side, reflecting the golden-hour sunlight. The streetlights are starting to flicker on as dusk approaches. Slight motion blur on the shoes conveys tension and height. Cinematic urban atmosphere, ultra-realistic textures, vertical depth, modern architectural details, 4K clarity
+
+Constant: red sneakers in any location
+
+Template:
+First-person view from the edge of a tall [LOCATION TYPE] in a modern city. The viewer’s legs and red sneakers in any location hang over the ledge, with the wind subtly lifting the loose laces. Far below, [OBJECTS IN DISTANCE] move along busy intersections, and tiny [PEOPLE TYPE] walk between cafes, buses, and traffic lights. Skyscrapers with glass facades rise on either side, reflecting the golden-hour sunlight. The streetlights are starting to flicker on as dusk approaches. Slight motion blur on the shoes conveys tension and height. Cinematic urban atmosphere, ultra-realistic textures, vertical depth, modern architectural details, 4K clarity

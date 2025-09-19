@@ -1,0 +1,4 @@
+Change Prompt: Change the lighting to a dramatic, chiaroscuro style with a single, strong light source;  replace smooth textures with rough, grainy surfaces like distressed wood and coarse fabric; depict her dynamically sketching in a vibrant, energetic pose.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:17:22

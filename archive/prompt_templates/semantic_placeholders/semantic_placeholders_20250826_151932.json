@@ -1,0 +1,35 @@
+{
+  "SUBJECT": {
+    "description": "The main subject of the image, a miniature newborn creature that is perched on a human thumb.",
+    "category": "subject",
+    "examples": [
+      "puppy",
+      "kitten",
+      "hatchling bird",
+      "baby turtle"
+    ],
+    "guidance": "Choose a small, newborn animal that can realistically be portrayed in a miniature form. The animal should be able to cling onto a human thumb, and it should have distinctive features that can be emphasized in a close-up shot."
+  },
+  "FEATURE 1": {
+    "description": "A distinctive feature of the newborn creature that is emphasized in the extreme close-up.",
+    "category": "feature",
+    "examples": [
+      "oversized expressive eyes",
+      "tiny beak",
+      "soft feathers",
+      "tiny scales"
+    ],
+    "guidance": "Choose a feature that is visually striking and can be emphasized in a close-up shot. This feature should add to the overall cuteness and appeal of the newborn creature."
+  },
+  "FEATURE 2": {
+    "description": "Another distinctive feature of the newborn creature that is emphasized in the extreme close-up.",
+    "category": "feature",
+    "examples": [
+      "soft fur",
+      "tiny claws",
+      "delicate wings",
+      "small shell"
+    ],
+    "guidance": "Choose another feature that is visually striking and can be emphasized in a close-up shot. This feature should add to the overall cuteness and appeal of the newborn creature."
+  }
+}

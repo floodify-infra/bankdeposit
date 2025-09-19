@@ -1,0 +1,10 @@
+Change Prompt: Change the scene to a dimly lit, rain-swept alleyway at night; shift the palette to deep blues, purples, and muted oranges;  and alter the mood to suspenseful and mysterious.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_107.jpg
+Timestamp: 2025-09-03 19:39:55
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

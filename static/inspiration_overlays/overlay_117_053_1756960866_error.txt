@@ -1,0 +1,4 @@
+Change Prompt: Change the texture to rough, painterly surfaces; shift the lighting to dramatic chiaroscuro with a single spotlight; animate the scene with dynamic, expressive poses; and adopt a low, dutch-angle shot emphasizing the man's power over the girl.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_117.jpg
+Timestamp: 2025-09-03 21:41:06

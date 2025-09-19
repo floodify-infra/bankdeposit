@@ -1,0 +1,4 @@
+Change Prompt: Change the perspective to a dramatic low angle shot, the texture to gritty, urban surfaces and clothing, and the motion to a dynamic, slightly blurred action pose; shift the palette to a vibrant, high-contrast street style aesthetic.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:40

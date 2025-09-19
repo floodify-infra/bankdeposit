@@ -1,0 +1,4 @@
+Change Prompt: Change the mood to intense concentration, the lighting to dramatic chiaroscuro, the perspective to a low-angle close-up shot, and the textures to rough, grainy surfaces and sharp metallic accents.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:14

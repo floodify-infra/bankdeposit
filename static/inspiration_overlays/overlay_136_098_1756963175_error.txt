@@ -1,0 +1,4 @@
+Change Prompt: Change the image to a vibrant, high-contrast scene:  a teenage girl in a flowing emerald green dress, dynamically leaping across a cobblestone street in a bustling European city, captured from a low, dynamic angle, conveying exhilaration and joyful freedom.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:35

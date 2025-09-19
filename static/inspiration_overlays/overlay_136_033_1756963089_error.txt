@@ -1,0 +1,4 @@
+Change Prompt: Change the scene to a gritty, urban alleyway at night, illuminated by neon signs; replace soft pastels with a vibrant cyberpunk palette of blues, purples, and electric greens;  texture should be rough, showing concrete, metal, and rain-slicked surfaces.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:09

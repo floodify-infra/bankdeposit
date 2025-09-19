@@ -1,0 +1,4 @@
+Change Prompt: Change the setting to a bright, sun-drenched beach at midday, the perspective to a high-angle, wide shot overlooking the figure, and the textures to shimmering, wet sand and flowing, translucent silk clothing.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_151.jpg
+Timestamp: 2025-09-03 22:50:40

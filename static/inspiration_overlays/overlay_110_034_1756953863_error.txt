@@ -1,0 +1,4 @@
+Change Prompt: Change the image to a gritty, low-light close-up shot of the athlete, now a weathered boxer with scarred skin and worn leather gloves, mid-powerful punch in a dimly lit, smoky boxing ring, featuring a desaturated, cool-toned palette of grays, browns, and deep blues.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_110.jpg
+Timestamp: 2025-09-03 19:44:23

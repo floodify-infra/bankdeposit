@@ -1,0 +1,5 @@
+Original Prompt:
+wallaby selfie of iconic animated wallaby, joyful happy expression, looking directly at mirror, fireworks in the distance, wearing white headphones, capturing both the fireworks in the sky and the reflection of streetlights, poking head out of a moving car window, outside window, reflection of animated wallaby front head in the car mirror, dark background street, night sky, night time, distorted, high noise, grainy texture, high ISO, low lighting, slightly out of focus, gritty, noisy quality, grainy texture, iconic animated wallaby 
+
+Template:
+[SUBJECT] selfie of iconic animated [SUBJECT], joyful happy expression, looking directly at mirror, [OBJECT] in the distance, wearing [FEATURE], capturing both the [OBJECT] in the sky and the reflection of streetlights, poking head out of a moving car window, outside window, reflection of animated [SUBJECT] front head in the car mirror, dark background street, night sky, night time, distorted, high noise, grainy texture, high ISO, low lighting, slightly out of focus, gritty, noisy quality, grainy texture, iconic animated [SUBJECT]

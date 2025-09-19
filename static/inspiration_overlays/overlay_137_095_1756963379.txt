@@ -1,0 +1,10 @@
+Change Prompt: Change the motion to a slow, graceful dance; the textures to rough, weathered stone and flowing, silken fabrics; the mood to serene contemplation.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_137.jpg
+Timestamp: 2025-09-03 22:22:59
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

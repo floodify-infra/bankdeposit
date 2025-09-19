@@ -1,0 +1,4 @@
+Change Prompt: Change the motion to a graceful, flowing dance in a sun-drenched beach setting,  the textures to soft sand and flowing fabrics, and the mood to joyful exuberance.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_113.jpg
+Timestamp: 2025-09-03 21:39:15

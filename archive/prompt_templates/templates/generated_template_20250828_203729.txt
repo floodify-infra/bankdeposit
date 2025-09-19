@@ -1,0 +1,2 @@
+Template:
+[SUBJECT] flying over a mystical [LOCATION] at sunset, golden hour lighting, cinematic composition --ar 9:16 --v 6

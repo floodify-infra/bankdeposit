@@ -1,0 +1,4 @@
+Change Prompt: Change the texture to rough, gritty concrete and distressed metal; shift the palette to deep blues, rusty oranges, and charcoal greys; depict dynamic motion, the girl leaping mid-air; and adopt a dramatic low-angle shot looking up at her.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:34

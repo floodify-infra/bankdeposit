@@ -1,0 +1,4 @@
+Change Prompt: Change the setting to a vibrant, bustling outdoor market at sunset, the lighting to dramatic golden hour sunlight with strong shadows, the textures to rough, textured fabrics and weathered stone, the motion to a dynamic, slightly blurred movement as she walks through the crowd, and the perspective to a low-angle wide shot.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:02

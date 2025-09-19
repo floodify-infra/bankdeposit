@@ -1,0 +1,4 @@
+Change Prompt: Change the motion to a dynamic, playful jump; the mood to exuberant joy; and the perspective to a low-angle, wide shot capturing her mid-air against a brightly colored, graffiti-covered wall.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:58

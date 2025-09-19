@@ -1,0 +1,4 @@
+Change Prompt: Change the texture to rough, gritty concrete and rusted metal; shift the mood to edgy, rebellious angst; and alter the palette to deep blues, burnt oranges, and charcoal grays.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:18:54

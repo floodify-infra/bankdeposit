@@ -1,0 +1,5 @@
+Original Prompt:
+Photo of an extreme low-angle shot from below, a person wearing colorful sneakers standing on top of the sky with a white cloud background, shot with a Canon EOS camera. Professional color grading enhances the vibrant colors and warm tones of the scene.
+
+Template:
+Photo of an extreme low-angle shot from below, a [SUBJECT] wearing [OBJECT] standing on top of the sky with a white cloud background, shot with a [CAMERA]. Professional color grading enhances the vibrant colors and warm tones of the scene.

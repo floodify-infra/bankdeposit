@@ -1,0 +1,9 @@
+Prompt 1:
+Scooby-Doo selfie of iconic animated Scooby-Doo, joyful happy expression, looking directly at mirror, fireworks in the distance, wearing a red bandana, capturing both the fireworks in the sky and the reflection of streetlights, poking head out of a moving car window, outside window, reflection of animated Scooby-Doo front head in the car mirror, dark background street, night sky, night time, distorted, high noise, grainy texture, high ISO, low lighting, slightly out of focus, gritty, noisy quality, grainy texture, iconic animated Scooby-Doo. --ar 1:1
+
+Prompt 2:
+Donald Duck selfie of iconic animated Donald Duck, joyful happy expression, looking directly at mirror, fireworks in the distance, wearing a blue sailor hat, capturing both the fireworks in the sky and the reflection of streetlights, poking head out of a moving car window, outside window, reflection of animated Donald Duck's front head in the car mirror, dark background street, night sky, night time, distorted, high noise, grainy texture, high ISO, low lighting, slightly out of focus, gritty, noisy quality, grainy texture, iconic animated Donald Duck. --ar 1:1
+
+Prompt 3:
+Bart Simpson selfie of iconic animated Bart Simpson, joyful happy expression, looking directly at mirror, fireworks in the distance, wearing a purple skateboard helmet, capturing both the fireworks in the sky and the reflection of streetlights, poking head out of a moving car window, outside window, reflection of animated Bart Simpson front head in the car mirror, dark background street, night sky, night time, distorted, high noise, grainy texture, high ISO, low lighting, slightly out of focus, gritty, noisy quality, grainy texture, iconic animated Bart Simpson. --ar 1:1
+

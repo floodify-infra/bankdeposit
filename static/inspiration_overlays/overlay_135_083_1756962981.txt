@@ -1,0 +1,10 @@
+Change Prompt: Change the image to depict a vibrant yellow butterfly perched on a bright blue, sun-drenched sunflower, viewed from a low angle, emphasizing the intricate details of its wings; evoke a serene, peaceful mood.
+Response Type: <class 'google.genai.types.GenerateContentResponse'>
+Reference Image: static/inspiration_overlays/temp_inspiration_135.jpg
+Timestamp: 2025-09-03 22:16:21
+Response Candidates: 1
+Response Parts: 1
+
+Part 0:
+  Type: <class 'google.genai.types.Part'>
+  Has inline_data: True

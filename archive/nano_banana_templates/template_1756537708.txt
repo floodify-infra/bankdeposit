@@ -1,0 +1,5 @@
+Original Prompt:
+Realistic photography, first-person POV riding on a dragon's back, holding reins with both hands, overlooking a bustling downtown of London. Below: London landmarks like the river Thames, Big ben, parliament, part of Westminster, etc. Shiny dragon scales at the edges, no horns on head, wings barely in frame. Epic, cinematic lighting, hyper-realistic, 8K resolution, sharp detail, grand fantasy atmosphere. Emphasize hands and reins, no visible dragon body
+
+Template:
+Realistic photography, first-person POV riding on a [SUBJECT]'s back, holding [OBJECT] with both hands, overlooking a bustling downtown of [CITY]. Below: [CITY] landmarks like [LANDMARK1], [LANDMARK2], [LANDMARK3], part of [LANDMARK4], etc. Shiny [SUBJECT] scales at the edges, no horns on head, wings barely in frame. Epic, cinematic lighting, hyper-realistic, 8K resolution, sharp detail, grand fantasy atmosphere. Emphasize hands and [OBJECT], no visible [SUBJECT] body.

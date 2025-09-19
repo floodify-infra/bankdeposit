@@ -1,0 +1,38 @@
+{
+  "SUBJECT": {
+    "description": "This placeholder represents the main subject of the image, a newborn creature that is small enough to perch on a human thumb.",
+    "category": "subject",
+    "examples": [
+      "puppy",
+      "kitten",
+      "bunny",
+      "hatchling bird",
+      "baby turtle"
+    ],
+    "guidance": "Choose a newborn animal that is small, cute, and has recognizable features. The creature should be able to perch on a human thumb and have a significant size difference with the human hand."
+  },
+  "FEATURE 1": {
+    "description": "This placeholder represents a distinctive feature of the newborn creature that is emphasized in the extreme close-up.",
+    "category": "feature",
+    "examples": [
+      "oversized expressive eyes",
+      "soft fur",
+      "tiny beak",
+      "delicate scales",
+      "fluffy feathers"
+    ],
+    "guidance": "Choose a feature that is visually striking and contributes to the overall cuteness and vulnerability of the newborn creature. The feature should be something that can be emphasized in a close-up shot."
+  },
+  "FEATURE 2": {
+    "description": "This placeholder represents another distinctive feature of the newborn creature that is emphasized in the extreme close-up.",
+    "category": "feature",
+    "examples": [
+      "tiny paws",
+      "soft whiskers",
+      "small wings",
+      "thin tail",
+      "tiny claws"
+    ],
+    "guidance": "Choose another feature that is visually striking and contributes to the overall cuteness and vulnerability of the newborn creature. The feature should be something that can be emphasized in a close-up shot."
+  }
+}

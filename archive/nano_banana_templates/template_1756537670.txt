@@ -1,0 +1,5 @@
+Original Prompt:
+A wide-angle, eye-level, photorealistic selfie-style shot features a beautiful ginger cat taking selfie from the top of Burj Khalifa, city dubai view below, real life, cat wearing black hoodie "Nirvana", Shot in a surreal style, with cinematic lighting and a shallow depth of field
+
+Template:
+A wide-angle, eye-level, photorealistic selfie-style shot features a [SUBJECT] taking selfie from the top of [LANDMARK], [CITY] view below, real life, [SUBJECT] wearing [CLOTHING], Shot in a surreal style, with cinematic lighting and a shallow depth of field.

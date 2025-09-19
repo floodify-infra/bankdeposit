@@ -1,0 +1,22 @@
+{
+  "SUBJECT": {
+    "description": "This placeholder represents the main character or entity in the image sequence. It is an iconic animated character that is the focus of the selfie.",
+    "category": "subject",
+    "examples": [
+      "Mickey Mouse",
+      "SpongeBob",
+      "Simba"
+    ],
+    "guidance": "Choose a well-known animated character that can be easily recognized and has a distinctive look. The character should be capable of expressing joy and happiness."
+  },
+  "OBJECT": {
+    "description": "This placeholder represents an accessory or object that the main character is wearing or using. In the original inspiration, it is a pair of white headphones.",
+    "category": "object",
+    "examples": [
+      "sunglasses",
+      "scarf",
+      "hat"
+    ],
+    "guidance": "Choose an object or accessory that can be associated with the chosen character and adds to its personality. The object should be white or a light color to stand out against the dark background."
+  }
+}

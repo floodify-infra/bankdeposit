@@ -1,0 +1,4 @@
+Change Prompt: Change the mood to energetic excitement, the motion to a dynamic jump shot, the textures to rough denim and vibrant graffiti, and the perspective to a low-angle, wide shot.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:19:14

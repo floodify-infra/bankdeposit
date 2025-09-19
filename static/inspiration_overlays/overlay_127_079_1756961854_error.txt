@@ -1,0 +1,4 @@
+Change Prompt: Change the palette to vibrant, saturated pastels; replace leather and fishnet with flowing silk and lace; shift the mood to playful and whimsical.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_127.jpg
+Timestamp: 2025-09-03 21:57:34

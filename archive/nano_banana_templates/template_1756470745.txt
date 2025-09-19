@@ -1,0 +1,5 @@
+Original Prompt:
+Photorealistic macro shot of a miniature newborn tiger perched on a human thumb. The extreme close-up emphasizes the delicate features of the newborn tiger, including its oversized expressive eyes and soft fur. The tiny creature clings to its thumb with its tiny paws. Sharp focus on the tiger and a shallow depth of field blurs the human hand, emphasizing the dramatic difference in size. Studio lighting for crisp detail and texture. 
+
+Template:
+Photorealistic macro shot of a miniature [NEWBORN_ANIMAL] perched on a [OBJECT]. The extreme close-up emphasizes the delicate features of the [NEWBORN_ANIMAL], including its [FEATURE_1] and [FEATURE_2]. The tiny creature clings to the [OBJECT] with its tiny paws. Sharp focus on the [NEWBORN_ANIMAL] and a shallow depth of field blurs the [OBJECT], emphasizing the dramatic difference in size. Studio lighting for crisp detail and texture.

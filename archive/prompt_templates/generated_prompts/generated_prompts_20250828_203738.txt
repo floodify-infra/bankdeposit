@@ -1,0 +1,3 @@
+Prompt 1:
+A majestic griffin flying over a mystical enchanted forest at sunset, golden hour lighting, cinematic composition. --ar 9:16 --v 6
+

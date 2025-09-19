@@ -1,0 +1,4 @@
+Change Prompt: Change the palette to deep blues, greens, and oranges; the textures to rough-hewn wood and metallic surfaces; the motion to a dynamic, slightly blurry action shot; and the lighting to dramatic chiaroscuro.
+Error: 'NoneType' object has no attribute 'parts'
+Reference Image: static/inspiration_overlays/temp_inspiration_136.jpg
+Timestamp: 2025-09-03 22:17:32

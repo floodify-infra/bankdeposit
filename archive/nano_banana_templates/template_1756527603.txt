@@ -1,0 +1,5 @@
+Original Prompt:
+the mad max rusted jeep waggoneer with vloggers inside filming him on iphones drives away down a dark desert road lined with cactus and abandonned cars
+
+Template:
+the [POST-APOCALYPTIC VEHICLE] with [CHARACTERS] inside filming him on [TECHNOLOGY] drives away down a dark [LANDSCAPE] lined with [NATURAL FEATURE] and [ABANDONED OBJECTS]
